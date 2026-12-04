@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Havens Beddings</title>
+  <meta name="description" content="Browse bedsheets, duvets, comforters and curtains from Havens Beddings.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo" aria-label="Havens Beddings home">
+        <svg class="logo-mark" viewBox="0 0 32 32" width="28" height="28" fill="none"
+          stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 25V9"/>
+          <path d="M4 25h24"/>
+          <path d="M28 25v-8a3 3 0 0 0-3-3H4"/>
+          <path d="M8 14V11a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v3"/>
+        </svg>
+        <span class="logo-text">Havens <span class="accent">Beddings</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="cart-btn" type="button" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>Our collection</h1>
+        <p class="lead">Bedsheets, duvets, comforters and curtains for every room.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="toolbar">
+          <div class="chips" id="filters"></div>
+          <div class="toolbar-right">
+            <input type="search" id="search" placeholder="Search products…" aria-label="Search products">
+            <select id="sort" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </div>
+        </div>
+        <p class="result-count" id="result-count"></p>
+        <div class="grid" id="product-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="about">
+    <div class="container footer-main">
+      <div class="footer-about" data-reveal>
+        <p class="eyebrow">Our story</p>
+        <h2>About Havens Beddings</h2>
+        <p>Havens Beddings began with a simple idea: the place you rest should feel as good as it looks. We bring together soft bedsheets, warm duvets, comfortable comforters and beautiful curtains — quality pieces at prices that make sense for everyday homes in Ghana.</p>
+      </div>
+      <aside class="footer-info" data-reveal aria-label="Our information">
+        <h3>Our Info</h3>
+        <ul>
+          <li>
+            <span class="info-label">Address</span>
+            <span>Adenta, Accra.</span>
+          </li>
+          <li>
+            <span class="info-label">Hours</span>
+            <span>Open from Monday to Sunday</span>
+          </li>
+          <li>
+            <span class="info-label">Contact</span>
+            <a href="tel:+233550045175">+233 55 004 5175</a>
+          </li>
+        </ul>
+      </aside>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Havens Beddings. All rights reserved.</p>
+      <p class="credit">Photography via <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>.</p>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="icon-btn" type="button" data-cart-close aria-label="Close cart">✕</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="cart-foot">
+      <button class="clear-cart" type="button" data-clear>Clear cart</button>
+      <div class="cart-total"><span>Total</span><strong id="cart-total">GH₵ 0.00</strong></div>
+      <button class="btn btn-block" type="button" data-checkout>Place order</button>
+      <p class="cart-note">Demo only — no payment is taken.</p>
+    </div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/shop.js"></script>
+  <script src="js/footer.js"></script>
+</body>
+</html>
